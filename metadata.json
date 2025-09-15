@@ -1,0 +1,5 @@
+{
+  "name": "Namu Trend Analyzer",
+  "description": "Displays trending keywords from Namu Wiki and uses Gemini AI to explain why they are trending, all with a sleek liquid glass design.",
+  "requestFramePermissions": []
+}
