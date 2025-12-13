@@ -1,0 +1,24 @@
+{
+  "name": "NEKBLE",
+  "short_name": "NEKBLE",
+  "description": "나무위키 실시간 트렌드 키워드를 보여주고, Gemini AI를 통해 트렌드 이유를 설명해주는 앱입니다. 세련된 리퀴드 글래스 디자인을 경험해보세요.",
+  "start_url": ".",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f1f5f9",
+  "theme_color": "#f1f5f9",
+  "icons": [
+    {
+      "src": "/nekble-logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/nekble-logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}
