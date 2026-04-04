@@ -1,6 +1,6 @@
 {
-  "name": "NEKBLE",
-  "short_name": "NEKBLE",
+  "name": "NEKBLE Trends",
+  "short_name": "NEKBLE Trends",
   "description": "나무위키 실시간 트렌드 키워드를 보여주고, Gemini AI를 통해 트렌드 이유를 설명해주는 앱입니다. 세련된 리퀴드 글래스 디자인을 경험해보세요.",
   "start_url": ".",
   "display": "standalone",
