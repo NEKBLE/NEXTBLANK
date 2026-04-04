@@ -120,7 +120,7 @@ function App() {
     linkIcon?: React.ReactNode 
   }) => (
     <div className="flex flex-col mb-5 mt-14 px-1">
-        <span className="text-[11px] font-extrabold text-blue-600 dark:text-blue-400 uppercase tracking-widest mb-1">NEKBLE</span>
+        <span className="text-[11px] font-extrabold text-blue-600 dark:text-blue-400 uppercase tracking-widest mb-1">NEKBLE Trends</span>
         <div className="flex items-end justify-between">
              <h2 className="text-[34px] font-bold text-gray-900 dark:text-white tracking-tight leading-none">{title}</h2>
              
@@ -158,7 +158,7 @@ function App() {
                 <div className="h-full flex flex-col">
                     <div className="flex-1 min-w-0 max-w-4xl mx-auto w-full">
                         <PageHeader 
-                            title="트렌드" 
+                            title="Trends" 
                             link="https://namu.wiki/" 
                             linkText="나무위키"
                             linkIcon={<NamuwikiIcon className="w-4 h-4" />}
